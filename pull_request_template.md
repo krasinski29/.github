@@ -1,4 +1,4 @@
-# <Verbo no imperativo: o que o PR faz, em uma linha>
+# <type>: <verbo no imperativo: o que o PR faz, em uma linha>
 
 ## Por quê
 Problema ou motivação em 1–3 linhas. Link da issue/nota, se houver.
